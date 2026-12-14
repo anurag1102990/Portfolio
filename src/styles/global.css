@@ -1079,6 +1079,11 @@ footer {
   animation: shimmer 2.5s infinite;
 }
 
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
 #featured .feature-title { font-size: 2rem; margin-bottom: 0.35rem; font-weight: 700; color: var(--text-primary); }
 #featured .feature-tagline { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.75rem; }
 #featured .feature-actions { margin-top: 0.75rem; display: flex; gap: 0.5rem; flex-wrap: wrap; }

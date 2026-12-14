@@ -3,10 +3,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
 <BaseLayout
-  title="Anurag Jain | AI/ML Portfolio"
-  description="Anurag Jain — AI/ML researcher and developer. Portfolio with projects in deep learning, reinforcement learning, and generative models."
-  ogTitle="Anurag Jain | AI/ML Portfolio"
-  ogDescription="AI/ML researcher and developer. Projects in deep learning, RL, and generative models."
+  title="Anurag Jain | AI/ML & Software Engineering Portfolio"
+  description="Anurag Jain — Software Development Engineer III at PCL Construction & AI/ML Engineer. Building production ML systems, computer vision pipelines, reinforcement learning agents, and full-stack AI platforms."
+  ogTitle="Anurag Jain | AI/ML & Software Engineering Portfolio"
+  ogDescription="Software Development Engineer III & AI/ML Engineer. Projects in production ML, computer vision, RL, and generative models."
   ogUrl="https://jainanurag.me/"
 >
   <Fragment slot="head">
@@ -23,6 +23,19 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         transform: translateY(-2px);
         box-shadow: 0 6px 20px var(--accent-glow);
       }
+      .project-date {
+        display: inline-block;
+        font-size: 0.78rem;
+        font-weight: 600;
+        color: var(--accent);
+        letter-spacing: 0.04em;
+        margin-bottom: 0.45rem;
+      }
+      .announce-bar {
+        padding-left: 4.5rem;
+        padding-right: 4.5rem;
+        flex-wrap: wrap;
+      }
       @media (min-width: 1024px) {
         .hero-aside-wrapper { display: flex; justify-content: flex-end; }
         .hero-aside { margin-left: auto; margin-right: 0; transform: translateX(24px); }
@@ -33,7 +46,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Anurag Jain",
-        "jobTitle": "ML Engineer",
+        "jobTitle": "Software Development Engineer III & ML Engineer",
         "alumniOf": "University of Alberta",
         "url": "https://jainanurag.me",
         "sameAs": [
@@ -46,7 +59,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
   <div class="announce-bar">
     <span class="pulse"></span>
-    <span>Graduating April 2026 • Open to Full-Time ML/Software Engineering Roles</span>
+    <span>SDE III @ PCL Construction • Building Production ML &amp; Software Systems</span>
     <a href="#contact" class="announce-cta">Let's Connect →</a>
   </div>
 
@@ -96,13 +109,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         </article>
         <article class="hero-metric">
           <span class="hero-metric-title">Focus areas</span>
-          <span class="hero-metric-value">Generative / RL / Applied ML</span>
-          <p class="hero-metric-copy">Generative models, RL, and applied ML — building diffusion pipelines, RL agents, and practical ML tools.</p>
+          <span class="hero-metric-value">Applied ML / CV / RL</span>
+          <p class="hero-metric-copy">Production ML pipelines, computer vision, RL agents, and LLM-powered full-stack AI tools.</p>
         </article>
         <article class="hero-metric">
           <span class="hero-metric-title">Impact</span>
-          <span class="hero-metric-value">50+ Users • 26x Accuracy</span>
-          <p class="hero-metric-copy">CodeNeuron serving 50+ users. Research achieving 26x improvement in RL agents.</p>
+          <span class="hero-metric-value">80+ Users • 40% → 80% RL</span>
+          <p class="hero-metric-copy">CodeNeuron serving 80+ users worldwide. Transformer RL doubling move-prediction accuracy.</p>
         </article>
       </div>
     </div>
@@ -111,9 +124,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <!-- About -->
   <section id="about">
     <h2>About Me</h2>
-    <p>I'm a Computing Science student at University of Alberta (graduating April 2026) who builds production ML systems and ships real products.</p>
-    <p>Recently: Built CodeNeuron (50+ active users), achieved 26x accuracy improvement in transformer-based RL research, and deployed full-stack platforms with Docker/GCP. I take ML from research to production.</p>
-    <p>Open to full-time ML Engineer or Software Engineer roles starting May 2026.</p>
+    <p>I'm a Computing Science graduate from the University of Alberta (BSc Specialization, Certificate in Data Science) who builds production ML systems and ships real products.</p>
+    <p>Currently: Software Development Engineer III (full-time contract) at PCL Construction after transitioning from my Data Science Internship, and Founder of CodeNeuron (80+ users worldwide with LLM-powered grading and Kubernetes on GCP). Previously conducted Transformer RL research at UAlberta (40% → 80% accuracy) and shipped real-time aerial pest detection on Cloud Run.</p>
+    <p>Always open to connecting on impactful Machine Learning, Data Science, and Software Engineering collaborations and opportunities.</p>
     <a href="https://drive.google.com/drive/folders/12z2T9Aqy72-tu6nEcZ2SYK3H2K8Vaalj?usp=sharing" class="cta cta-ghost" target="_blank" rel="noopener">View Resume</a>
   </section>
 
@@ -125,13 +138,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <h2 class="feature-title">
           CodeNeuron <span style="color: var(--muted); font-weight: 400">(Early Access)</span>
         </h2>
-        <p class="feature-tagline">An ML/AI practice platform with a browser IDE and a safe code runner. Shipping fast — collaborators welcome.</p>
-        <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 2rem;">
+        <p class="feature-tagline">An AI/ML learning platform with a browser IDE, Docker/Kubernetes sandbox runner, LLM-powered grading, and AI interview simulation — serving 80+ users worldwide.</p>
+        <div style="display: flex; gap: 0.65rem; flex-wrap: wrap; margin-bottom: 2rem;">
+          <span class="tag">TypeScript</span>
           <span class="tag">React</span>
           <span class="tag">FastAPI</span>
-          <span class="tag">Python</span>
           <span class="tag">Docker</span>
-          <span class="tag">Firebase</span>
+          <span class="tag">Kubernetes</span>
+          <span class="tag">GCP</span>
+          <span class="tag">LLMs</span>
         </div>
         <div class="feature-actions">
           <a href="/projects/codeneuron" class="btn-sm btn-primary">About CodeNeuron</a>
@@ -152,13 +167,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <div class="edu-year">2022–2026</div>
         <div class="edu-content">
           <div class="edu-degree">
-            <span class="edu-badge">BSc Computing Science</span>
-            <span class="edu-univ">@ University of Alberta</span>
+            <span class="edu-badge">BSc Computing Science, Specialization</span>
+            <span class="edu-univ">@ University of Alberta • Edmonton, Canada</span>
           </div>
           <div class="edu-details">
-            • Specialization: Artificial Intelligence &amp; Machine Learning<br />
-            • Key Courses: Deep Learning, Computer Vision, Algorithms, Data Science<br />
-            • Awards: Dean's List (2024, 2025)
+            • Credentials: Certificate in Data Science<br />
+            • Key Courses: Data Science, Machine Learning, AI, DSA, Software Engineering, Databases, Computer Networks<br />
+            • Awards: Dean's Honors List (2024, 2025, 2026)
           </div>
         </div>
       </article>
@@ -169,63 +184,87 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <section id="experience" class="exp-alt">
     <h2>Experience</h2>
     <div class="exp-list">
-      <article class="exp-card" data-start="2025-04" data-end="present">
+      <article class="exp-card" data-start="2026-12" data-end="present">
         <header class="exp-top">
-          <div class="exp-role">Undergraduate Researcher <span>@ University of Alberta</span></div>
+          <div class="exp-role">Software Development Engineer III (Full-Time Contract) <span>@ PCL Construction</span></div>
           <div class="exp-meta">
-            <span class="exp-chip"><time class="exp-start">April 2025</time> — <time class="exp-end present">Present</time> • <span class="exp-duration">ongoing</span></span>
+            <span class="exp-chip"><time class="exp-start">December 2026</time> — <time class="exp-end present">Present</time> • <span class="exp-duration">ongoing</span></span>
           </div>
         </header>
-        <p class="exp-summary">Research in AI/ML with focus on deep learning, reinforcement learning, and generative models.</p>
+        <p class="exp-summary">Canadian Industrial Division • Edmonton, Canada.</p>
         <ul class="exp-bullets">
-          <li>Implemented transformer-based RL agents for Skat (imperfect-information card game), achieving 26x improvement in move prediction accuracy (3% → 80%) through behavioral cloning</li>
-          <li>Engineered custom MLP policy networks with logit-level action masking, reducing training loss by 58%</li>
-          <li>Built hybrid Java-Python architecture integrating game engine with ML models for real-time decision-making</li>
+          <li>Transitioned from Data Science Intern to a full-time contract SDE III role in the Canadian Industrial Division.</li>
+          <li>Building an internal company web platform that combines machine learning, computer vision, and automated data handling to streamline construction engineering workflows — saving engineers time and effort while increasing accuracy.</li>
         </ul>
         <div class="tags exp-tags">
-          <span class="tag">Deep Learning</span>
-          <span class="tag">Reinforcement Learning</span>
-          <span class="tag">Generative Models</span>
+          <span class="tag">Software Engineering</span>
+          <span class="tag">Computer Vision</span>
+          <span class="tag">Machine Learning</span>
+          <span class="tag">Data Pipelines</span>
+        </div>
+      </article>
+
+      <article class="exp-card" data-start="2026-09" data-end="2026-12">
+        <header class="exp-top">
+          <div class="exp-role">Data Science Intern <span>@ PCL Construction</span></div>
+          <div class="exp-meta">
+            <span class="exp-chip"><time class="exp-start">September 2026</time> — <time class="exp-end">December 2026</time> • <span class="exp-duration">4 mos</span></span>
+          </div>
+        </header>
+        <p class="exp-summary">Canadian Industrial Division • Edmonton, Canada.</p>
+        <ul class="exp-bullets">
+          <li>Worked on the Data Science team in the Canadian Industrial Division on exploratory data analysis, ML modeling, and data visualization for construction analytics; converted to a full-time contract SDE III role.</li>
+        </ul>
+        <div class="tags exp-tags">
+          <span class="tag">Data Science</span>
+          <span class="tag">ML Modeling</span>
+          <span class="tag">EDA</span>
+          <span class="tag">Data Visualization</span>
         </div>
       </article>
 
       <article class="exp-card" data-start="2025-04" data-end="present">
         <header class="exp-top">
-          <div class="exp-role">Founder &amp; Developer <span>@ CodeNeuron</span></div>
+          <div class="exp-role">Founder &amp; Full-Stack AI Developer <span>@ CodeNeuron</span></div>
           <div class="exp-meta">
             <span class="exp-chip"><time class="exp-start">April 2025</time> — <time class="exp-end present">Present</time> • <span class="exp-duration">ongoing</span></span>
           </div>
         </header>
-        <p class="exp-summary">Built full-stack ML learning platform serving 50+ active users with automated code evaluation and real-time feedback.</p>
+        <p class="exp-summary">Built and deployed an AI/ML learning platform serving 80+ users worldwide; sole owner of infra, backend, and ML pipeline.</p>
         <ul class="exp-bullets">
-          <li>Developed browser-based IDE with secure Dockerized sandbox for Python execution, implementing isolated environments for safe user-submitted code</li>
-          <li>Deployed on GCP with CI/CD pipelines (GitHub Actions), automating container orchestration for 30+ ML problems across 9 topics</li>
-          <li>Built automated grading system evaluating ML implementations with instant visual feedback (metrics, plots)</li>
+          <li>Built full-stack TypeScript/React + FastAPI platform with LLM-powered grading pipelines and instant visual evaluation feedback.</li>
+          <li>Engineered Dockerized sandbox execution with isolated per-user environments for safe Python code evaluation, orchestrated with Kubernetes and deployed on GCP with CI/CD via GitHub Actions.</li>
+          <li>Built an automated AI-powered interview simulation that analyzes user code and generates personalized follow-up questions with real-time grading, feedback loops, and retry logic.</li>
         </ul>
         <div class="tags exp-tags">
-          <span class="tag">Product</span>
+          <span class="tag">TypeScript</span>
           <span class="tag">React</span>
           <span class="tag">FastAPI</span>
           <span class="tag">Docker</span>
+          <span class="tag">Kubernetes</span>
+          <span class="tag">GCP</span>
+          <span class="tag">LLMs</span>
         </div>
       </article>
 
-      <article class="exp-card" data-start="2025-01" data-end="2025-04">
+      <article class="exp-card" data-start="2025-04" data-end="2026-04" data-duration="1 yr">
         <header class="exp-top">
-          <div class="exp-role">Machine Learning Capstone <span>@ PCL Construction</span></div>
+          <div class="exp-role">Undergraduate Research Assistant <span>@ University of Alberta</span></div>
           <div class="exp-meta">
-            <span class="exp-chip"><time class="exp-start">January 2025</time> — <time class="exp-end">April 2025</time> • <span class="exp-duration">4 mos</span></span>
+            <span class="exp-chip"><time class="exp-start">April 2025</time> — <time class="exp-end">April 2026</time> • <span class="exp-duration">1 yr</span></span>
           </div>
         </header>
-        <p class="exp-summary">Built ML models for analyzing complex BIM data to automate parts of construction planning.</p>
+        <p class="exp-summary">End-to-end model development across prototyping, training, and evaluation for imperfect-information card-game AI.</p>
         <ul class="exp-bullets">
-          <li>Structured high‑dimensional building information (BIM) for downstream ML tasks.</li>
-          <li>Achieved 98.21% training accuracy and 95.17% testing accuracy, with robust F1-scores (Train F1: 0.9239, Test F1: 0.8113).</li>
+          <li>Evolved card-game AI architecture from an MLP baseline to a Transformer with hybrid Imitation + Reinforcement Learning, pushing move-prediction accuracy from 40% to 80%.</li>
+          <li>Cut training loss by 58% via behavioral cloning; introduced logit-level action masking to eliminate illegal-move exploration in an imperfect-information environment.</li>
+          <li>Built hybrid Java–Python architecture integrating the game engine with ML models for real-time decision-making.</li>
         </ul>
         <div class="tags exp-tags">
-          <span class="tag">Machine Learning</span>
-          <span class="tag">BIM</span>
-          <span class="tag">Python</span>
+          <span class="tag">Transformers</span>
+          <span class="tag">Reinforcement Learning</span>
+          <span class="tag">Imitation Learning</span>
+          <span class="tag">PyTorch</span>
         </div>
       </article>
 
@@ -255,36 +294,41 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     <h2>Projects</h2>
     <div class="project-grid">
       <div class="project-card">
-        <h3>Vision Transformer &amp; Image Captioning</h3>
-        <p>Implemented a ViT for CIFAR‑10 image classification and built an image captioning pipeline by pairing a pre‑trained ViT with GPT‑2. Achieved over 80&nbsp;% test accuracy and bridged vision and language with a BLEU score of 0.06 on Flickr8k.</p>
+        <span class="project-date">Jan 2026 – Apr 2026 • Capstone</span>
+        <h3>Forest Pest Detection via Transfer Learning</h3>
+        <p>Trained a RetinaNet object detector on 45K+ drone images to identify damaged trees, achieving 0.86 F2 despite extreme class imbalance (1.8% positive rate). Beat a YOLO baseline by 15% using Focal Loss to minimize false negatives, with real-time inference on GCP Cloud Run + FastAPI.</p>
         <div class="tags">
           <span class="tag">Computer Vision</span>
-          <span class="tag">Transformer</span>
-          <span class="tag">ViT</span>
-          <span class="tag">Image Captioning</span>
+          <span class="tag">RetinaNet</span>
+          <span class="tag">Focal Loss</span>
+          <span class="tag">GCP Cloud Run</span>
+          <span class="tag">FastAPI</span>
         </div>
-        <a href="https://github.com/anurag1102990/ViT-and-GPT2-Captioning" class="project-link" target="_blank" rel="noopener">GitHub Repository</a>
+        <a href="https://beetlz-ui.vercel.app/" class="project-link" target="_blank" rel="noopener">Live Demo</a>
       </div>
       <div class="project-card">
-        <h3>Object Detection &amp; Segmentation</h3>
-        <p>Trained a U‑Net based model for object detection and semantic segmentation on noisy MNIST digits. Tuned hyper‑parameters on Google Colab, reaching 94&nbsp;% accuracy, 82&nbsp;% IoU, and 75&nbsp;% pixel‑wise precision.</p>
+        <span class="project-date">Jan 2025 – Apr 2025 • PCL Capstone</span>
+        <h3>Applied Machine Learning Project — BIM Connectivity</h3>
+        <p>Designed and trained an MPNN-based GNN model for BIM component connectivity prediction, achieving 0.9574 F2 with perfect recall and outperforming the team's best result. Engineered end-to-end data pipelines for 100K+ BIM spatial data points using Python, Pandas, and IFCOpenShell.</p>
         <div class="tags">
-          <span class="tag">Computer Vision</span>
-          <span class="tag">Segmentation</span>
-          <span class="tag">U‑Net</span>
-          <span class="tag">IoU</span>
+          <span class="tag">GNN</span>
+          <span class="tag">MPNN</span>
+          <span class="tag">BIM</span>
+          <span class="tag">Python</span>
+          <span class="tag">Pandas</span>
+          <span class="tag">IFCOpenShell</span>
         </div>
-        <a href="https://github.com/anurag1102990/Object-Detection-and-Semantic-Segmentation" class="project-link" target="_blank" rel="noopener">GitHub Repository</a>
       </div>
       <div class="project-card">
-        <h3>Generative Models</h3>
-        <p>Designed VAE, DDPM and DDIM models from scratch to generate class‑conditioned FashionMNIST images. Implemented robust training pipelines with model checkpointing and gradient clipping, achieving 86&nbsp;% classification accuracy on generated samples.</p>
+        <span class="project-date">Nov 2024</span>
+        <h3>Generative Models on FashionMNIST</h3>
+        <p>Implemented VAE, DDPM, and DDIM diffusion models from scratch, achieving 86% classification accuracy on generated samples. Built a U-Net noise-prediction backbone with cosine noise scheduling, sinusoidal time-step embeddings, and gradient clipping for sample diversity and training stability.</p>
         <div class="tags">
           <span class="tag">Generative Models</span>
           <span class="tag">VAE</span>
           <span class="tag">DDPM</span>
           <span class="tag">DDIM</span>
-          <span class="tag">FashionMNIST</span>
+          <span class="tag">U-Net</span>
         </div>
         <a href="https://github.com/anurag1102990/VAE-DDIM-DDPM" class="project-link" target="_blank" rel="noopener">GitHub Repository</a>
       </div>
@@ -296,31 +340,34 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     <h2>Skills</h2>
     <div class="skills-grid">
       <div class="skill-group">
+        <div class="skill-label">ML / AI</div>
+        <div class="skill-tags">
+          <span class="tag">PyTorch</span><span class="tag">TensorFlow</span><span class="tag">Scikit-Learn</span>
+          <span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">LangChain</span>
+          <span class="tag">RL</span><span class="tag">Deep Learning</span><span class="tag">Transformers</span>
+        </div>
+      </div>
+      <div class="skill-group">
         <div class="skill-label">Languages</div>
         <div class="skill-tags">
-          <span class="tag">Python</span><span class="tag">Java</span><span class="tag">C++</span>
-          <span class="tag">Assembly</span><span class="tag">Dart</span><span class="tag">Flutter</span><span class="tag">React</span>
+          <span class="tag">Python</span><span class="tag">TypeScript</span><span class="tag">JavaScript</span>
+          <span class="tag">C++</span><span class="tag">Java</span><span class="tag">SQL</span>
+          <span class="tag">HTML/CSS</span><span class="tag">Flutter/Dart</span>
         </div>
       </div>
       <div class="skill-group">
-        <div class="skill-label">Frameworks</div>
+        <div class="skill-label">Full Stack</div>
         <div class="skill-tags">
-          <span class="tag">PyTorch</span><span class="tag">TensorFlow</span>
-          <span class="tag">scikit‑learn</span><span class="tag">OpenCV</span>
+          <span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">Node.js</span>
+          <span class="tag">REST APIs</span><span class="tag">Auth0</span><span class="tag">Firebase</span>
         </div>
       </div>
       <div class="skill-group">
-        <div class="skill-label">ML Focus</div>
+        <div class="skill-label">Infrastructure</div>
         <div class="skill-tags">
-          <span class="tag">Reinforcement Learning</span><span class="tag">Deep Learning</span>
-          <span class="tag">Computer Vision</span><span class="tag">Generative Models</span><span class="tag">Transformers</span>
-        </div>
-      </div>
-      <div class="skill-group">
-        <div class="skill-label">Tools</div>
-        <div class="skill-tags">
-          <span class="tag">Git</span><span class="tag">Docker</span><span class="tag">Linux</span>
-          <span class="tag">Figma</span><span class="tag">Colab</span><span class="tag">Jupyter</span>
+          <span class="tag">Docker</span><span class="tag">Kubernetes</span>
+          <span class="tag">Google Cloud Platform</span><span class="tag">GitHub Actions (CI/CD)</span>
+          <span class="tag">Linux</span>
         </div>
       </div>
     </div>
@@ -344,6 +391,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <button id="backToTop" class="to-top" aria-label="Back to top" title="Back to top">▲</button>
 
   <footer>
-    <p>&copy; 2025 Anurag Jain. Built with love for AI/ML.</p>
+    <p>&copy; 2026 Anurag Jain. Built with love for AI/ML.</p>
   </footer>
 </BaseLayout>

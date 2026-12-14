@@ -60,7 +60,7 @@ Getting there was not straightforward. Making Docker compatible with the existin
 
 Under the hood, the platform runs on a stack built for speed, isolation, and low overhead. The frontend is React with Vite and Tailwind — fast to develop, fast to load. The backend is FastAPI with Python handling the REST API and all core ML logic. Infrastructure sits on Firebase for authentication and database, Docker for containerized code execution, and Google Cloud Run for serverless deployment. Every piece was chosen for a reason: keep it lean, keep it secure, and keep it cheap enough that a solo developer can actually run it in the early phases.
 
-<img src = "/images/blog/Architecture.png">
+<img src="/images/blog/Architecture.png" alt="CodeNeuron system architecture — React frontend, FastAPI backend, Docker sandbox, Firebase, and Google Cloud Run" />
 
 ## What’s Next
 
@@ -69,8 +69,6 @@ CodeNeuron is still early, and there is a lot more coming.
 For instance, a neural network playground is almost ready, where users can visualize why each layer exists and watch how it transforms data to complete tasks like image detection. And AI integration is on the roadmap, not just hints and code comments, but personalized learning roadmaps and follow-up questions after each problem to mimic a real interview environment and push users to think deeper.
 
 The goal has always been the same. Close the gap between knowing ML and using it.
-
-What’s the one thing that would’ve made ML actually click for you, not just in theory, but in real-world application?
 
 ---
 

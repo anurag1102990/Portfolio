@@ -451,6 +451,10 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         line-height: 1.15;
         margin: 0.5rem 0 1rem;
       }
+      .cn-cta-title::after {
+        margin-left: auto;
+        margin-right: auto;
+      }
       .cn-cta-sub {
         color: var(--text-secondary);
         font-size: 1rem;
@@ -491,15 +495,20 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       }
 
       /* ══════════ RESPONSIVE ══════════ */
+      @media (max-width: 900px) {
+        .cn-stack-groups { grid-template-columns: repeat(3, 1fr); }
+      }
       @media (max-width: 640px) {
         .cn-steps { grid-template-columns: repeat(2, 1fr); }
         .cn-stats-grid { grid-template-columns: repeat(2, 1fr); }
+        .cn-stack-groups { grid-template-columns: repeat(2, 1fr); }
         .cn-stat-num { font-size: 2rem; }
       }
       @media (max-width: 420px) {
         .cn-stats-grid { grid-template-columns: repeat(2, 1fr); }
         .cn-stat:not(:last-child)::after { display: none; }
         .cn-steps { grid-template-columns: 1fr; }
+        .cn-stack-groups { grid-template-columns: 1fr; }
       }
     </style>
   </Fragment>
@@ -511,7 +520,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   <header class="cn-hero">
     <span class="cn-hero-badge">Early Access</span>
     <h1 class="cn-hero-title">CodeNeuron</h1>
-    <p class="cn-hero-sub">Hands-on ML practice. Real scenarios, a browser IDE, and instant feedback, so you learn by actually shipping solutions, not watching lectures.</p>
+    <p class="cn-hero-sub">Hands-on ML practice. Real scenarios, a browser IDE, LLM-powered grading, and AI interview simulation — so you learn by actually shipping solutions, not watching lectures.</p>
     <div class="cn-hero-actions">
       <a class="cn-hero-cta" href="https://codeneuron.tech/" target="_blank" rel="noopener">Try it live →</a>
       <a class="cn-hero-cta-ghost" href="#problem">Learn more</a>
@@ -536,8 +545,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <span class="cn-stat-label">Step Workflow</span>
       </div>
       <div class="cn-stat">
-        <span class="cn-stat-num" data-count="50">50+</span>
-        <span class="cn-stat-label">Registered Users</span>
+        <span class="cn-stat-num" data-count="80">80+</span>
+        <span class="cn-stat-label">Users Worldwide</span>
       </div>
     </div>
   </section>
@@ -583,6 +592,16 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
           <h3>Just-in-Time Theory</h3>
           <p>Short concept notes surface only when you need them. Learn the why without breaking momentum.</p>
         </article>
+        <article class="cn-feature">
+          <div class="cn-feature-icon">🤖</div>
+          <h3>LLM-Powered Grading</h3>
+          <p>Automated grading pipelines evaluate your ML implementation with structured feedback loops and retry logic.</p>
+        </article>
+        <article class="cn-feature">
+          <div class="cn-feature-icon">💬</div>
+          <h3>AI Interview Simulation</h3>
+          <p>Analyzes your submitted code and generates personalized follow-up questions like a live technical interview.</p>
+        </article>
       </div>
     </div>
   </section>
@@ -623,8 +642,6 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 
   <div class="cn-divider"></div>
 
-  <div class="cn-divider"></div>
-
   <!-- ── STACK ── -->
   <section class="cn-stack-section">
     <div class="cn-stack-inner cn-reveal">
@@ -634,23 +651,27 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
           <div class="cn-stack-group-label">Frontend</div>
           <div class="cn-stack-cards">
             <div class="cn-stack-card"><div class="cn-stack-card-icon">⚛️</div><div class="cn-stack-card-text"><span class="cn-stack-card-name">React</span><span class="cn-stack-card-role">Component UI</span><span class="cn-stack-card-cat">Frontend</span></div></div>
+            <div class="cn-stack-card"><div class="cn-stack-card-icon">📘</div><div class="cn-stack-card-text"><span class="cn-stack-card-name">TypeScript</span><span class="cn-stack-card-role">Type-safe client</span><span class="cn-stack-card-cat">Frontend</span></div></div>
             <div class="cn-stack-card"><div class="cn-stack-card-icon">⚡</div><div class="cn-stack-card-text"><span class="cn-stack-card-name">Vite</span><span class="cn-stack-card-role">Dev &amp; bundler</span><span class="cn-stack-card-cat">Frontend</span></div></div>
             <div class="cn-stack-card"><div class="cn-stack-card-icon">🎨</div><div class="cn-stack-card-text"><span class="cn-stack-card-name">Tailwind</span><span class="cn-stack-card-role">Styling system</span><span class="cn-stack-card-cat">Frontend</span></div></div>
           </div>
         </div>
         <div>
-          <div class="cn-stack-group-label">Backend</div>
+          <div class="cn-stack-group-label">Backend &amp; AI</div>
           <div class="cn-stack-cards">
             <div class="cn-stack-card"><div class="cn-stack-card-icon">🚀</div><div class="cn-stack-card-text"><span class="cn-stack-card-name">FastAPI</span><span class="cn-stack-card-role">REST API</span><span class="cn-stack-card-cat">Backend</span></div></div>
             <div class="cn-stack-card"><div class="cn-stack-card-icon">🐍</div><div class="cn-stack-card-text"><span class="cn-stack-card-name">Python</span><span class="cn-stack-card-role">Core ML logic</span><span class="cn-stack-card-cat">Backend</span></div></div>
+            <div class="cn-stack-card"><div class="cn-stack-card-icon">🤖</div><div class="cn-stack-card-text"><span class="cn-stack-card-name">LLM Pipelines</span><span class="cn-stack-card-role">Grading &amp; interviews</span><span class="cn-stack-card-cat">AI / ML</span></div></div>
           </div>
         </div>
         <div>
           <div class="cn-stack-group-label">Infrastructure</div>
           <div class="cn-stack-cards">
-            <div class="cn-stack-card"><div class="cn-stack-card-icon">🐳</div><div class="cn-stack-card-text"><span class="cn-stack-card-name">Docker</span><span class="cn-stack-card-role">Containerization</span><span class="cn-stack-card-cat">Infrastructure</span></div></div>
+            <div class="cn-stack-card"><div class="cn-stack-card-icon">🐳</div><div class="cn-stack-card-text"><span class="cn-stack-card-name">Docker</span><span class="cn-stack-card-role">Isolated sandboxes</span><span class="cn-stack-card-cat">Infrastructure</span></div></div>
+            <div class="cn-stack-card"><div class="cn-stack-card-icon">☸️</div><div class="cn-stack-card-text"><span class="cn-stack-card-name">Kubernetes</span><span class="cn-stack-card-role">Container orchestration</span><span class="cn-stack-card-cat">Infrastructure</span></div></div>
+            <div class="cn-stack-card"><div class="cn-stack-card-icon">☁️</div><div class="cn-stack-card-text"><span class="cn-stack-card-name">Google Cloud Platform</span><span class="cn-stack-card-role">Cloud deployment</span><span class="cn-stack-card-cat">Infrastructure</span></div></div>
+            <div class="cn-stack-card"><div class="cn-stack-card-icon">⚙️</div><div class="cn-stack-card-text"><span class="cn-stack-card-name">GitHub Actions</span><span class="cn-stack-card-role">Automated CI/CD</span><span class="cn-stack-card-cat">Infrastructure</span></div></div>
             <div class="cn-stack-card"><div class="cn-stack-card-icon">🔥</div><div class="cn-stack-card-text"><span class="cn-stack-card-name">Firebase</span><span class="cn-stack-card-role">Auth &amp; database</span><span class="cn-stack-card-cat">Infrastructure</span></div></div>
-            <div class="cn-stack-card"><div class="cn-stack-card-icon">☁️</div><div class="cn-stack-card-text"><span class="cn-stack-card-name">Google Cloud Run</span><span class="cn-stack-card-role">Serverless deploy</span><span class="cn-stack-card-cat">Infrastructure</span></div></div>
           </div>
         </div>
       </div>
@@ -673,9 +694,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
           <div class="cn-roadmap-card-desc">Deep learning, NLP &amp; time series.</div>
         </div>
         <div class="cn-roadmap-card">
-          <div class="cn-roadmap-card-icon">💡</div>
-          <div class="cn-roadmap-card-title">Hints &amp; walkthroughs</div>
-          <div class="cn-roadmap-card-desc">Layered hints so you get unstuck fast.</div>
+          <div class="cn-roadmap-card-icon">🔬</div>
+          <div class="cn-roadmap-card-title">Neural net playground</div>
+          <div class="cn-roadmap-card-desc">Visualize how each layer transforms data.</div>
         </div>
         <div class="cn-roadmap-card">
           <div class="cn-roadmap-card-icon">📍</div>
@@ -684,8 +705,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         </div>
         <div class="cn-roadmap-card">
           <div class="cn-roadmap-card-icon">📊</div>
-          <div class="cn-roadmap-card-title">Smarter feedback</div>
-          <div class="cn-roadmap-card-desc">Better metrics &amp; model diagnostics.</div>
+          <div class="cn-roadmap-card-title">Deeper diagnostics</div>
+          <div class="cn-roadmap-card-desc">Expanded model profiling &amp; error analysis.</div>
         </div>
         <div class="cn-roadmap-card">
           <div class="cn-roadmap-card-icon">👥</div>
@@ -715,7 +736,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   </section>
 
   <footer class="cn-footer">
-    &copy; 2025 Anurag Jain
+    &copy; 2026 Anurag Jain
   </footer>
 
   <button id="backToTop" class="to-top" aria-label="Back to top" title="Back to top">▲</button>

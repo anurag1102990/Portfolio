@@ -125,7 +125,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const today = new Date();
     function parseYM(ym) { if (!ym) return null; if (String(ym).toLowerCase() === 'present') return today; const [y, m] = String(ym).split('-').map(Number); if (!y || !m) return null; return new Date(y, m - 1, 1); }
     function monthsBetween(a, b) { const years = b.getFullYear() - a.getFullYear(); const months = b.getMonth() - a.getMonth(); return years * 12 + months + 1; }
-    cards.forEach(card => { const start = parseYM(card.dataset.start || ''); const end = parseYM(card.dataset.end || ''); const durEl = card.querySelector('.exp-duration'); if (start && end && durEl) { const total = Math.max(1, monthsBetween(start, end)); const years = Math.floor(total / 12); const months = total % 12; const parts = []; if (years > 0) parts.push(`${years} yr${years>1?'s':''}`); if (months > 0) parts.push(`${months} mo${months>1?'s':''}`); durEl.textContent = parts.join(' ') || '1 mo'; } });
+    cards.forEach(card => { const durEl = card.querySelector('.exp-duration'); if (!durEl) return; if (card.dataset.duration) { durEl.textContent = card.dataset.duration; return; } const start = parseYM(card.dataset.start || ''); const end = parseYM(card.dataset.end || ''); if (start && end) { const total = Math.max(1, monthsBetween(start, end)); const years = Math.floor(total / 12); const months = total % 12; const parts = []; if (years > 0) parts.push(`${years} yr${years>1?'s':''}`); if (months > 0) parts.push(`${months} mo${months>1?'s':''}`); durEl.textContent = parts.join(' ') || '1 mo'; } });
   })();
 
   // ===== Parallax tilt effect on project + featured cards =====
